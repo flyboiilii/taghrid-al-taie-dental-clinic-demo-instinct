@@ -15,9 +15,12 @@ Every page carries `noindex, nofollow, nocache` and a visible bilingual line say
 | WhatsApp | +971 50 787 1951 (wa.me/971507871951) | Opening wa.me on this number shows no WhatsApp Business name, only the bare number (checked 17 December 2026). It is the mobile on her Google listing, so the button ships, but the number is unconfirmed. |
 | Google rating | 4.9 from 399 reviews | Google listing, read 17 December 2026 |
 | Opening hours | Saturday, Sunday, Tuesday and Thursday 9:00 to 17:00; Monday and Wednesday 12:00 to 20:00; closed Friday | Google listing hours panel, read 17 December 2026 |
-| Treatments | Fillings, root canal treatment and whitening, published on her own WordPress page (altaiedental.wordpress.com), plus the tagline used in the hero. | As recorded |
+| Treatments | Fillings, root canal treatment and whitening, the three services listed on her own site (altaiedental.wordpress.com). Her About page adds bridges and crowns among the procedures she practises. Neither her site nor her listing publishes prices. | Her own WordPress site and her Google listing, read 17 December 2026 |
 | Photographs | Listing photographs only | The hero photograph and the two room photographs are the clinic's own photographs from its public Google listing, captioned on the page as exactly that. |
 | Review quote | One review, Arabic as written plus our English translation | Sabah Mechti, 5 stars, a month before 17 December 2026, about a root canal filling. Arabic as written on the listing, with our English translation labelled as ours. |
+| Review topics | clean clinic 18, Dr. Taghreed 15, experienced doctor 12, wisdom tooth extraction 10 | The grouped topics on the clinic's Google reviews panel, read in the English listing on 17 December 2026. Only the topics shown on the panel are used; the labels are the listing's own. |
+| Owner posts | None on the listing | The listing's place panel carries no owner posts, updates or offers section (checked 17 December 2026). |
+| Arabic numerals | Arabic-Indic throughout, unbreakable | Every Arabic-Indic numeral run is wrapped in a span with class nw at render, and a build gate fails if any bare run survives in the body. Phone numbers, plus codes and unit numbers stay in Latin digits. |
 
 ## Deliberately left out
 
